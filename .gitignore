@@ -1,0 +1,19 @@
+# Compiler files
+cache/
+out/
+
+# IDE
+.idea/
+.vscode/
+
+# Ignores development broadcast logs
+broadcast/
+
+# Docs
+docs/
+
+# Dotenv file
+.env
+
+# macOS
+.DS_Store
